@@ -1,4 +1,4 @@
-# Veil Cinema 🦉
+# Veil 🦉
 
 Watch **HDR streams together** + screen-share + voice chat with friends — in one app.
 
